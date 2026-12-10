@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 4.3 · الحساسية وتغيير افتراضين · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D4_3_sensitivity.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day4.html#lab-4-3">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 4.3</span>
+<h1>الحساسية وتغيير افتراضين</h1>
+<p>تبدأ من النموذج المرجعي فتختبر ستة افتراضات صعودًا وهبوطًا، وترتبها بأثرها، ثم تعيد التوصية حين يغير زميل افتراضين</p>
+<div class="meta"><span>35 دقيقة</span><span>اليوم 4</span><span>الجلسة 3: الحساسية والسيناريوهات</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="4.3">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>جدول حساسية لستة افتراضات، مرتبة بأثرها على صافي القيمة الحالية.</li>
+      <li>قيمة التحول للطلب: كم يمكن أن ينخفض مشترو السنة الأولى قبل أن يصبح صافي القيمة الحالية سالبًا.</li>
+      <li>توصية أُعيدت صياغتها حين غيّر زميل افتراضين معًا، وشرطها مكتوب.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <div class="files">
+    <a href="files/business_case_reference.xlsx" target="_blank"><b>business_case_reference.xlsx</b><span>النموذج المرجعي: ابدأ منه حتى تتطابق الأرقام في القاعة</span></a>
+  </div>
+  <p class="small">سياسة الذكاء الاصطناعي: مساعد مرشد في الصيغ، بوصف الأعمدة دون رفع الملف. غيّر المدخلات في ورقة <code>Inputs</code> وحدها، وأعد كل مدخل إلى قيمته قبل أن تغيّر غيره.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · غيّر كل افتراض صعودًا وهبوطًا وسجّل الأثر <span class="min">12 د</span></h3>
+    <table>
+      <tr><th>الافتراض</th><th>التغيير</th><th>أدنى</th><th>أعلى</th></tr>
+      <tr><td>الأسعار الثلاثة</td><td>± 20%</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>مشترو السنة الأولى</td><td>± 30%</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>الإلغاء</td><td>× 1.5 و× 0.5</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>تكلفة الخدمة</td><td>± 30%</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>تكلفة البناء</td><td>± 30%</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>التشغيل الثابت</td><td>± 20%</td><td class="fill"></td><td class="fill"></td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h3>2 · رتب الافتراضات بالأثر <span class="min">5 د</span></h3>
+    <p>الأثر = الفرق بين أعلى صافي قيمة حالية وأدناه. رتب الستة تنازليًا. الافتراضات الأولى هي ما ستسأل عنه اللجنة.</p>
+  </div>
+
+  <div class="step">
+    <h3>3 · احسب قيمة التحول للطلب <span class="min">7 د</span></h3>
+    <p>اخفض مشتري السنة الأولى في الشرائح الثلاث بالنسبة نفسها، نقطة مئوية بعد أخرى، حتى يصبح صافي القيمة الحالية سالبًا. النسبة التي قبلها هي قيمة التحول. الاستعداد للدفع ليس عقدًا، فكم هامش الخطأ في تقديرك؟</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · غيّر افتراضين معًا وأعد التوصية <span class="min">6 د</span></h3>
+    <p>يختار زميلك افتراضين ويغيرهما في نموذجك كما ستفعل اللجنة. أعد صياغة توصيتك بصوتك في دقيقة: إطلاق، أو إعادة تصميم، أو توقف، ولماذا.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · اكتب شرط التوصية <span class="min">5 د</span></h3>
+    <div class="prompt" data-tool="قالب الشرط">نوصي بـ<span class="ph">القرار</span> بشرط <span class="ph">الافتراض الحاسم</span> لا يقل عن <span class="ph">قيمة التحول</span>. نتحقق منه بـ<span class="ph">الدليل</span> قبل <span class="ph">الموعد</span>، وإلا <span class="ph">القرار البديل</span>.</div>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ إضافي</h3>
+    <p>ارسم مخطط الإعصار (tornado) للافتراضات الستة في جدول البيانات.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>أي افتراضين أكبر أثرًا، وأيهما أقل؟</li>
+    <li>كم قيمة التحول لمشتري السنة الأولى؟</li>
+    <li>إذا انخفض الطلب 30% والأسعار 20% معًا، ما التوصية؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب: مفتاح المختبر</summary>
+    <ul>
+      <li><b>الأثر (الفرق):</b> مشترو السنة الأولى 3,486,803 (<span class="ltr">−662,282</span> إلى 2,824,521)؛ الأسعار 2,779,002 (<span class="ltr">−593,291</span> إلى 2,185,710)؛ التشغيل الثابت 1,440,499؛ الإلغاء 889,216؛ تكلفة الخدمة 708,973؛ البناء 540,000.</li>
+      <li><b>قيمة التحول:</b> يبقى صافي القيمة الحالية موجبًا حتى انخفاض 13% في مشتري السنة الأولى، ويصبح سالبًا عند 14% (<span class="ltr">−44,797</span>). هامش الخطأ في تقدير «واحدة من أربع» أكبر من ذلك، فالشرط ضروري.</li>
+      <li><b>معًا:</b> <span class="ltr">−1,704,156</span>، ولا يتعادل. التوصية: إعادة تصميم أو تأجيل: تجربة مدفوعة مع ثلاثة مشترين قبل البناء الكامل، أو خفض التشغيل الثابت.</li>
+      <li><b>شرط مقبول:</b> «نوصي بالإطلاق بشرط ألا يقل مشترو السنة الأولى عن 11 في الشرائح المدفوعة، نتحقق منه بخطابات نية قبل اعتماد ميزانية البناء، وإلا نعيد التصميم.»</li>
+      <li><b>فصل المهام:</b> المكتب يوصي؛ الإدارة المالية تتحقق من الحساسية؛ اللجنة تقرر وتكتب الشرط في قرارها.</li>
+      <li>التحقق بالكود: <code>uv run labs/solutions/check.py 4.3</code>.</li>
+    </ul>
+  </details>
+</article>
+<nav class="pager"><a href="D4_2_break_even.html" rel="prev">→ المختبر السابق</a><a href="D4_4_portfolio.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع c96ea21</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T13:51:24Z","version":"2027.1.0","commit":"c96ea21"},"course":{"id":"lds-adv-301","code":"LDS-ADV-301","title":"منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-adv-301/","repo":"SDAIAAcademy/lds-adv-301","home":"../index.html"},"lab":{"id":"4.3","title":"الحساسية وتغيير افتراضين","summary":"تبدأ من النموذج المرجعي فتختبر ستة افتراضات صعودًا وهبوطًا، وترتبها بأثرها، ثم تعيد التوصية حين يغير زميل افتراضين","minutes":35,"day":4,"unit":"اليوم 4","session":3,"deck":"../slides/day4.html#lab-4-3","prev":"D4_2_break_even.html","next":"D4_4_portfolio.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

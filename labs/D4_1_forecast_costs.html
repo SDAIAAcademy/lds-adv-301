@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 4.1 · التوقع والتكاليف · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D4_1_forecast_costs.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day4.html#lab-4-1">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 4.1</span>
+<h1>التوقع والتكاليف</h1>
+<p>تبني في نموذج البداية صفوف المشتركين والإيراد وتكلفة الخدمة والتكاليف الثابتة لخمس سنوات، وتربط كل افتراض بمصدره</p>
+<div class="meta"><span>35 دقيقة</span><span>اليوم 4</span><span>الجلسة 1: التوقعات والتكاليف</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="4.1">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>نموذج بداية تفهم كل صف فيه: المشتركون لكل شريحة، والإيراد، وتكلفة الخدمة، والتكاليف الثابتة، والتدفق الصافي والمتراكم لخمس سنوات.</li>
+      <li>مصدر مكتوب لكل افتراض في ورقة المدخلات، وثلاثة افتراضات معلّمة تحتاج دليلًا.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <div class="files">
+    <a href="files/business_case_start.xlsx" target="_blank"><b>business_case_start.xlsx</b><span>نموذج البداية لمنتج «مؤشر الطلب على المحطات»: ورقتا Inputs وModel</span></a>
+    <a href="files/business_case_inputs.csv" target="_blank"><b>business_case_inputs.csv</b><span>المدخلات نفسها في ملف نصي، مع ملاحظة لكل منها</span></a>
+    <a href="files/use_cases_reference.txt" target="_blank"><b>use_cases_reference.txt</b><span>مصدر أعداد المشترين في السنة الأولى</span></a>
+    <a href="files/pricing_inputs.csv" target="_blank"><b>pricing_inputs.csv</b><span>مصدر الأسعار وتكلفة الخدمة</span></a>
+  </div>
+  <p class="small">النموذج مصنف «مقيد» في الحالة. سياسة الذكاء الاصطناعي: مساعد مرشد في الصيغ، بوصف الأعمدة دون رفع الملف. لا تفتح <code>business_case_reference.xlsx</code> قبل المختبر 4.2.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · افتح نموذج البداية وراجع المدخلات <span class="min">5 د</span></h3>
+    <p>في ورقة <code>Inputs</code> ثمانية عشر مدخلًا ملونًا، وكل صيغة في ورقة <code>Model</code> تقرأ منها. لا تكتب رقمًا داخل صيغة: غيّر المدخل.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · تتبع صيغة المشتركين لكل شريحة <span class="min">7 د</span></h3>
+    <p>المشتركون في سنة = من بقي من السنة السابقة بعد الإلغاء + مشتركون جدد بنسبة من مشتركي السنة الأولى، مقربًا إلى عدد صحيح. اكتب الصيغة بالكلمات لشريحة واحدة، ثم احسب السنة الثانية للشريحة الاحترافية بيدك.</p>
+    <div class="prompt" data-tool="مساعد مرشد">في جدول بيانات، الخلية <span class="ph">C4</span> فيها <code>=ROUND(B4*(1-churn)+buyers_y1*new_share,0)</code>. اشرح لي ما تقوله الصيغة عن المشتركين، ومتى يكون هذا الافتراض ضعيفًا، دون أن تحسب أرقامًا.</div>
+  </div>
+
+  <div class="step">
+    <h3>3 · تحقق من الإيراد وتكلفة الخدمة <span class="min">8 د</span></h3>
+    <p>الإيراد = مجموع (المشتركين × السعر) للشرائح الثلاث. تكلفة الخدمة = مجموع (المشتركين × تكلفة الخدمة) + الجهات الحكومية × تكلفة خدمتها. لماذا تظهر الجهات الحكومية في التكلفة ولا تظهر في الإيراد؟ احسب السنة الأولى بيدك وقارن.</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · اكتب مصدر كل افتراض <span class="min">8 د</span></h3>
+    <table>
+      <tr><th>المدخل</th><th>القيمة</th><th>المصدر</th></tr>
+      <tr><td>buyers_pro_y1 …</td><td class="fill"></td><td class="fill"></td></tr>
+    </table>
+    <p class="small">المصدر ملف ومختبر: المسح في 2.2، والصحيفة في 3.1، والأسعار في 3.2. وما لا مصدر له في ملفات اليومين الأولين يُكتب «افتراض المكتب».</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · علّم ثلاثة افتراضات تحتاج دليلًا <span class="min">7 د</span></h3>
+    <p>اختر الثلاثة التي لو تغيرت تغير القرار في رأيك، واكتب لكل منها الدليل الذي يقويه: مقابلة، أو تجربة مدفوعة، أو عرض سعر من مورد.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ إضافي</h3>
+    <p>أضف صفًا لتكلفة التسجيل والموافقات السنوية، وقدّرها، واكتب أثرها على التدفق المتراكم.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم مشتركًا احترافيًا في السنة الثانية، ومن أين جاء الرقم؟</li>
+    <li>كم الإيراد والتدفق الصافي في السنة الأولى؟</li>
+    <li>في أي سنة يصبح التدفق المتراكم موجبًا؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب: مفتاح المختبر</summary>
+    <ul>
+      <li><b>المشتركون:</b> أساسي 3، 4، 5، 6، 7؛ احترافي 8، 11، 13، 15، 17 (السنة 2: 8 × 0.85 + 8 × 0.5 = 10.8، أي 11)؛ مؤسسي 1 في كل السنوات.</li>
+      <li><b>السنة 1:</b> الإيراد 1,264,000؛ تكلفة الخدمة 246,000 (منها 24,000 للجهات الحكومية الست)؛ الثابتة 1,010,000؛ التدفق 8,000.</li>
+      <li><b>المتراكم:</b> <span class="ltr">−1,050,000</span> ثم <span class="ltr">−1,042,000</span> ثم <span class="ltr">−716,000</span> ثم <span class="ltr">−164,000</span> ثم 614,000 في السنة 4 ثم 1,618,000.</li>
+      <li><b>المصادر:</b> المشترون من حالتي الاستخدام المرجعيتين (واحدة من أربع)؛ الأسعار وتكلفة الخدمة من 3.2؛ الجهات الحكومية الست من <code>pricing_inputs.csv</code>؛ الإلغاء والانضمام وتكاليف البناء والتشغيل والامتثال افتراضات المكتب.</li>
+      <li><b>الافتراضات الأضعف:</b> مشترو السنة الأولى، ونسبة الانضمام، والتشغيل الثابت؛ والحساسية في 4.3 تؤكد ذلك.</li>
+      <li><b>الإضافي (مثال):</b> 20,000 في السنة يخفض صافي القيمة الحالية 75,816 إلى 720,394.</li>
+      <li><b>فصل المهام:</b> المكتب يبني النموذج؛ الإدارة المالية تراجع التكاليف ومعدل الخصم؛ ولا يعدّل المكتب الافتراضات بعد المراجعة دون سجل إصدارات.</li>
+      <li>التحقق بالكود: <code>uv run labs/solutions/check.py 4.1</code>.</li>
+    </ul>
+  </details>
+</article>
+<nav class="pager"><a href="D3_4_regulatory_screen.html" rel="prev">→ المختبر السابق</a><a href="D4_2_break_even.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع c96ea21</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T13:51:24Z","version":"2027.1.0","commit":"c96ea21"},"course":{"id":"lds-adv-301","code":"LDS-ADV-301","title":"منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-adv-301/","repo":"SDAIAAcademy/lds-adv-301","home":"../index.html"},"lab":{"id":"4.1","title":"التوقع والتكاليف","summary":"تبني في نموذج البداية صفوف المشتركين والإيراد وتكلفة الخدمة والتكاليف الثابتة لخمس سنوات، وتربط كل افتراض بمصدره","minutes":35,"day":4,"unit":"اليوم 4","session":1,"deck":"../slides/day4.html#lab-4-1","prev":"D3_4_regulatory_screen.html","next":"D4_2_break_even.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-ax="lab" data-track="executives">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المختبر 2.3 · التكلفة والسوق لأصل واحد · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_3_cost_market.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">صفحة المقرر</a><a href="../slides/day2.html#lab-2-3">العودة إلى الشرائح</a></nav></div>
+<span class="tag">المختبر 2.3</span>
+<h1>التكلفة والسوق لأصل واحد</h1>
+<p>تقدّر قيمة أصل أعداد الركوب لكل ساعة (A02) بمنهج التكلفة من سجلات التكاليف، وبمنهج السوق من ست صفقات مماثلة</p>
+<div class="meta"><span>35 دقيقة</span><span>اليوم 2</span><span>الجلسة 3: منهجا التكلفة والسوق</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.3">
+  <div class="box goal">
+    <h3>ستخرج من هذا المختبر بـ</h3>
+    <ul>
+      <li>تقدير لقيمة أصل أعداد الركوب لكل ساعة (A02) بمنهج التكلفة، بندًا بندًا.</li>
+      <li>تقدير لقيمته بمنهج السوق من الصفقات المماثلة بعد استبعاد ما لا يماثل وتعديل الباقي.</li>
+      <li>سطران يشرحان الفرق بين التقديرين.</li>
+    </ul>
+  </div>
+
+  <h2>ما تحتاجه</h2>
+  <div class="files">
+    <a href="files/valuation_rules.txt" target="_blank"><b>valuation_rules.txt</b><span>قواعد المقرر للمناهج الثلاثة والتوفيق بينها</span></a>
+    <a href="files/cost_records.csv" target="_blank"><b>cost_records.csv</b><span>سبعة بنود إنفاق مرتبطة بالأصل، بحصته منها ونسبة تقادمها</span></a>
+    <a href="files/comparables.csv" target="_blank"><b>comparables.csv</b><span>ست صفقات شراء لسجلات أعداد ركوب في مدن ومزودين آخرين</span></a>
+  </div>
+  <p class="small">سجلات التكاليف مصنفة «مقيد» في الحالة: لا ترفعها إلى مساعد. سياسة الذكاء الاصطناعي: مساعد مرشد في الصيغ بوصف الأعمدة. لا تفتح <code>valuation_start.xlsx</code> قبل المختبر 2.4: فيه تقديرا هذا المختبر.</p>
+
+  <h2>الخطوات</h2>
+
+  <div class="step">
+    <h3>1 · اقرأ قواعد التقدير وسجلات التكاليف <span class="min">5 د</span></h3>
+    <p>اقرأ منهجي التكلفة والسوق في <code>valuation_rules.txt</code>. ثم اقرأ عمود <code>note</code> في كل بند تكلفة: بعض البنود لا يتكرر لو بُني الأصل اليوم، وبعضها لا ينتج البيانات أصلًا.</p>
+  </div>
+
+  <div class="step">
+    <h3>2 · احسب تكلفة الإحلال بندًا بندًا <span class="min">9 د</span></h3>
+    <p>لكل بند <code>replace_today</code> فيه «نعم»: المبلغ × حصة الأصل × (1 − التقادم ÷ 100). ثم اجمع. واكتب بجانب المجموع ما أُنفق على البنود السبعة كلها.</p>
+    <table>
+      <tr><th>البند</th><th>يدخل؟</th><th>قيمة الإحلال</th></tr>
+      <tr><td>K01 … K07</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td><b>المجموع</b></td><td></td><td class="fill"></td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h3>3 · استبعد الصفقات غير المماثلة وعدّل الباقي <span class="min">9 د</span></h3>
+    <p>استبعد الصفقة الحصرية والصفقات قبل 2023، واكتب سبب كل استبعاد. للباقي: السعر ÷ عدد المحطات، ثم × 1.25 إن كانت الدقة «يومي».</p>
+  </div>
+
+  <div class="step">
+    <h3>4 · احسب الوسيط لكل محطة وقيمة السوق <span class="min">6 د</span></h3>
+    <p>الوسيط لا المتوسط: صفقة واحدة كبيرة لا تجر التقدير. قيمة السوق = الوسيط × 64 محطة في شبكة الهيئة.</p>
+  </div>
+
+  <div class="step">
+    <h3>5 · اكتب سبب الفرق بين التقديرين <span class="min">6 د</span></h3>
+    <p>سطران: أي التقديرين أعلى، ولماذا لا يساوي ما أُنفق على البنود قيمة الأصل.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ إضافي</h3>
+    <p>أعد الحساب مع إبقاء الصفقة الحصرية، واكتب أثرها على قيمة السوق، ولماذا يبقى استبعادها صحيحًا.</p>
+  </div>
+
+  <h2>أسئلة تحقق</h2>
+  <ol class="checks">
+    <li>كم تقدير التكلفة، وكم أُنفق على البنود السبعة؟</li>
+    <li>أي صفقتين استبعدت، ولماذا؟</li>
+    <li>كم قيمة السوق، وبأي وسيط لكل محطة؟</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>للمدرّب: مفتاح المختبر</summary>
+    <ul>
+      <li><b>التكلفة:</b> K01 172,800؛ K02 609,000؛ K04 105,000؛ K05 208,000؛ K06 144,000. K03 لا يتكرر (ترحيل لمرة واحدة) وK07 لا ينتج بيانات (تسويق). المجموع <b>1,238,800</b>، مقابل 13,220,000 أُنفقت على البنود السبعة.</li>
+      <li><b>السوق:</b> تُستبعد M3 (حصرية، والسياسة تشترط الإتاحة دون تمييز، فسعرها لا يمثل ما يمكن أن تحصل عليه الهيئة) وM5 (2021). المعدل لكل محطة: M1 23,958، M2 21,667 (بعد × 1.25)، M4 25,000، M6 23,333. الوسيط 23,646، فالقيمة <b>1,513,333</b>.</li>
+      <li><b>الفرق:</b> السوق أعلى بنحو 275 ألفًا: المشتري يدفع مقابل ما يغنيه عنه السجل، لا مقابل ما أنفقته الهيئة. وأغلب الإنفاق صُرف لتحصيل الأجرة لا لإنتاج البيانات، فحصة الأصل منه صغيرة.</li>
+      <li><b>الإضافي:</b> مع M3 يصبح الوسيط 23,958 والقيمة 1,533,333. الأثر صغير لأن الوسيط يقاوم القيم المتطرفة، والاستبعاد صحيح لأن الهيئة لا تبيع حصريًا.</li>
+      <li><b>فصل المهام:</b> المحلل يحسب، ومالكة الأصل (إدارة الأجرة والإيرادات) تؤكد حصص البنود ونسب التقادم مع الإدارة المالية، ولا يحدد المحلل الحصة التي ترفع تقديره.</li>
+      <li><b>خطأ شائع:</b> جمع المبالغ دون الحصة، أو إدخال K03 وK07، أو استخدام المتوسط (23,490 لكل محطة) بدل الوسيط.</li>
+      <li>التحقق بالكود: <code>uv run labs/solutions/check.py 2.3</code>.</li>
+    </ul>
+  </details>
+</article>
+<nav class="pager"><a href="D2_2_value_proposition.html" rel="prev">→ المختبر السابق</a><a href="D2_4_income_reconcile.html" rel="next">المختبر التالي ←</a></nav>
+</main>
+<footer><div class="wrap">أكاديمية سدايا · مسار التنفيذيين والقادة · منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها<br><span class="muted">إصدار المقرر 2027.1.0 · المحرّك 1.0.0 · بُني في ⁦2026-12-09⁩ · الإيداع c96ea21</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T13:51:24Z","version":"2027.1.0","commit":"c96ea21"},"course":{"id":"lds-adv-301","code":"LDS-ADV-301","title":"منتجات البيانات وتقدير قيمتها وتحقيق الإيرادات منها","track":"executives","lang":"ar","dir":"rtl","url":"https://sdaiaacademy.github.io/lds-adv-301/","repo":"SDAIAAcademy/lds-adv-301","home":"../index.html"},"lab":{"id":"2.3","title":"التكلفة والسوق لأصل واحد","summary":"تقدّر قيمة أصل أعداد الركوب لكل ساعة (A02) بمنهج التكلفة من سجلات التكاليف، وبمنهج السوق من ست صفقات مماثلة","minutes":35,"day":2,"unit":"اليوم 2","session":3,"deck":"../slides/day2.html#lab-2-3","prev":"D2_2_value_proposition.html","next":"D2_4_income_reconcile.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>
